@@ -1,0 +1,14 @@
+<svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" className="drop-shadow-[0_0_10px_rgba(56,189,248,0.8)]">
+    <path d="M50 5L90 30V70L50 95L10 70V30L50 5Z" stroke="url(#paint0_linear)" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M50 25L75 40V60L50 75L25 60V40L50 25Z" fill="url(#paint1_linear)"/>
+    <defs>
+      <linearGradient id="paint0_linear" x1="10" y1="5" x2="90" y2="95" gradientUnits="userSpaceOnUse">
+        <stop stopColor="#38BDF8"/>
+        <stop offset="1" stopColor="#818CF8"/>
+      </linearGradient>
+      <linearGradient id="paint1_linear" x1="25" y1="25" x2="75" y2="75" gradientUnits="userSpaceOnUse">
+        <stop stopColor="#38BDF8" stopOpacity="0.8"/>
+        <stop offset="1" stopColor="#6366F1" stopOpacity="0.8"/>
+      </linearGradient>
+    </defs>
+  </svg>
